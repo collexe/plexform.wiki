@@ -1,1 +1,1 @@
-Copyrights 
+© 2022 Collexe
