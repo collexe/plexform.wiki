@@ -1,1 +1,1 @@
-![Collexe](https://avatars.githubusercontent.com/u/76674661?s=96&v=4) © 2022 Collexe
+![Collexe](https://collexe.com/wp-content/uploads/2022/07/Cx-Logo.png)
