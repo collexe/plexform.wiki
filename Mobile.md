@@ -11,5 +11,5 @@
 [Postman](https://www.postman.com/downloads/)
 
 ### Table of Contents
-* [Mobile](https://github.com/collexe/plexform/wiki/Xamarin)
-* [Mobile](https://github.com/collexe/plexform/wiki/MAUI)
+* [Xamarin](https://github.com/collexe/plexform/wiki/Xamarin)
+* [MAUI](https://github.com/collexe/plexform/wiki/MAUI)
