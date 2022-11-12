@@ -1,4 +1,4 @@
-## Prerequisite
+### Prerequisite
 
 [Github Desktop](https://desktop.github.com/)
 
@@ -9,7 +9,3 @@
 [.Net 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) (NET MAUI)
 
 [Postman](https://www.postman.com/downloads/)
-
-# Xamarin
-
-# MAUI
